@@ -130,9 +130,9 @@ dmypy.json
 
 # Project specific
 # Downloaded subtitle files
-srt/
+# srt/
 # Generated summary files
-output/
+# output/
 # Test output files
 test_output/
 demo_output/
